@@ -1,0 +1,12 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/app/build
+/audio-engine/build
+/captures
+.cxx
+*.apk
+*.aab
